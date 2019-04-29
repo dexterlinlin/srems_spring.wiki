@@ -1,1 +1,0 @@
-# [安装jdk](https://www.cnblogs.com/equation/p/5328523.html)
