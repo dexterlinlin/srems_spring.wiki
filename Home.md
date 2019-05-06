@@ -6,7 +6,9 @@
     更新指定项目的vue：？？
 
  ## docker
+
     [常用命令](https://www.cnblogs.com/Csir/p/6888474.html)
+    [镜像加速](https://cr.console.aliyun.com/cn-hangzhou/instances/mirrors)
  ### docker-compose
  ```Shell
  docker-compose up -d  
